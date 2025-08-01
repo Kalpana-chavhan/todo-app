@@ -1,0 +1,1 @@
+: 📝 To-Do App A minimal and interactive to-do list web app built using HTML, CSS, and JavaScript. It allows users to: Add and delete tasks View tasks in a clean list format Get instant feedback messages Enjoy a responsive and user-friendly interface Perfect for beginners learning DOM manipulation and front-end development!
